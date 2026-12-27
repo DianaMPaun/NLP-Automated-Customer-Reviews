@@ -1,0 +1,17 @@
+# Virtual environment
+.venv/
+venv/
+
+# Datasets and trained models
+datasets/
+models/
+
+# Environment variables and credentials
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
